@@ -7,7 +7,7 @@
 ## Qué incluye
 
 - **Global (2015–2025):** recuperación de la taquilla en dólares corrientes y sin inflación, entradas vendidas, precio real de la entrada, formatos premium, cine como evento, cambio en el público, franquicias vs. historias originales, rentabilidad por película, la "muerte del blockbuster", Marvel, el auge del terror, mercados, estrenos y distribuidoras.
-- **Latinoamérica (2019–2025):** público perdido y recuperado por país y peso del cine nacional.
+- **Latinoamérica (2019–2025):** recuperación del público por país, entradas por salario mínimo, peso del cine nacional, el efecto de la cuota de pantalla en Brasil, dependencia de un solo éxito local y estructura de exhibición.
 
 ## Algunos hallazgos
 
